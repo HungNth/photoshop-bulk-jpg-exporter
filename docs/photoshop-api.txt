@@ -1,0 +1,2 @@
+UXP Scripting: https://developer.adobe.com/photoshop/uxp/2022/scripting/
+Photoshop API: https://developer.adobe.com/photoshop/uxp/2022/ps_reference/

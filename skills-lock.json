@@ -16,6 +16,16 @@
       "sourceType": "github",
       "computedHash": "35ec9acf08dabb77ca240330d10dd1a562ca869fe75e67ae12c4e472eb7fe498"
     },
+    "photoshop-uxp-scripting": {
+      "source": "HungNth/agent-skills",
+      "sourceType": "github",
+      "computedHash": "bb324fad88402a59f774d9e7d68669bf795d04399ef029a9fffe6b9f54770d2e"
+    },
+    "skill-creator": {
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "computedHash": "57f470f512f45bdac598e302bc72fd62bf2b649fc7fad032efe97720149cde4d"
+    },
     "writing-plans": {
       "source": "obra/superpowers",
       "sourceType": "github",
