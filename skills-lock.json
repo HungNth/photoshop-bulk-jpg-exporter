@@ -4,21 +4,25 @@
     "executing-plans": {
       "source": "obra/superpowers",
       "sourceType": "github",
+      "skillPath": "skills/executing-plans/SKILL.md",
       "computedHash": "2f709d1a2c7564f8ce6a9bb707e7f5451117ba80f8e8e2302662c29bc61246a6"
     },
     "javascript-testing-patterns": {
       "source": "wshobson/agents",
       "sourceType": "github",
+      "skillPath": "plugins/javascript-typescript/skills/javascript-testing-patterns/SKILL.md",
       "computedHash": "325957f63862a4ef54726b34d3cfad105a918fcdcf6d08e11dc8d803dbd2a7a0"
     },
     "modern-javascript-patterns": {
       "source": "wshobson/agents",
       "sourceType": "github",
+      "skillPath": "plugins/javascript-typescript/skills/modern-javascript-patterns/SKILL.md",
       "computedHash": "35ec9acf08dabb77ca240330d10dd1a562ca869fe75e67ae12c4e472eb7fe498"
     },
     "photoshop-uxp-scripting": {
       "source": "HungNth/agent-skills",
       "sourceType": "github",
+      "skillPath": "skills/photoshop-uxp-scripting/SKILL.md",
       "computedHash": "bb324fad88402a59f774d9e7d68669bf795d04399ef029a9fffe6b9f54770d2e"
     },
     "skill-creator": {
@@ -29,6 +33,7 @@
     "writing-plans": {
       "source": "obra/superpowers",
       "sourceType": "github",
+      "skillPath": "skills/writing-plans/SKILL.md",
       "computedHash": "bfaed11054ad8021c66860244e2d2e0d1eca483ae9f5fbfcb956e99c61f5c3d7"
     }
   }
